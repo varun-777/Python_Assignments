@@ -1,3 +1,16 @@
+# Build a Hospital Management System using inheritance:
+
+# Person — name, age, gender, mobile; a method show_details()
+# Doctor(Person) — adds specialization, consultation_fee; a method treat(). Its __init__ must call super().__init__()
+# Cardiologist(Doctor) — adds perform_surgery(); override treat() and use super().treat() inside it
+# Patient(Person) — adds patient_id, disease
+# Then:
+
+# Create one of each and call every method
+# Print the MRO of Cardiologist
+# Use isinstance() to prove a Cardiologist is also a Doctor and a Person
+# Show that a Person object cannot call treat(), and explain why in a comment
+
 class Person():
     def __init__(self, name, age, gender, mobile):
         self.name = name
